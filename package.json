@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@reclaimprotocol/zk-fetch": "0.7.0",
+    "@reclaimprotocol/zk-fetch": "2.1.0",
     "axios": "^1.13.2",
     "koffi": "^2.14.1",
     "mongoose": "^9.0.1",
